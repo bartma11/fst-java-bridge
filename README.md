@@ -1,4 +1,4 @@
-# fst_bridge
+# fst-java-bridge
 
 C wrapper library around [fstlib](https://github.com/fstpackage/fstlib) for use with Java's [Project Panama](https://openjdk.org/projects/panama/) Foreign Function Interface (FFI).
 
