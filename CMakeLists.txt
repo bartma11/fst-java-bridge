@@ -14,7 +14,7 @@ if (OPENMP_FOUND)
 endif()
 
 # Path to fstlib root
-set(FSTLIB_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../fst/fstlib")
+set(FSTLIB_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../fstlib")
 
 # Add compression libraries from fstlib
 add_subdirectory(${FSTLIB_DIR}/ext/lz4 ${CMAKE_CURRENT_BINARY_DIR}/lz4)

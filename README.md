@@ -18,7 +18,7 @@ The bridge provides two main operations:
 - CMake ≥ 3.10
 - A C++11 compatible compiler (GCC, Clang)
 - OpenMP (optional, for parallel decompression)
-- fstlib source tree at `../fst/fstlib` (relative to this directory)
+- fstlib source tree at `../fstlib` (sibling submodule)
 
 ### Build steps
 
@@ -32,7 +32,7 @@ This produces `libfstbridge.so` in the `build/` directory. The parent Scala/Kotl
 
 ## Third-Party Code
 
-This project uses [fstlib](https://github.com/fstpackage/fstlib), which is licensed under the **Mozilla Public License 2.0 (MPL-2.0)**. The fstlib source code (included via the `../fst/fstlib` submodule) retains its original license.
+This project uses [fstlib](https://github.com/fstpackage/fstlib), which is licensed under the **Mozilla Public License 2.0 (MPL-2.0)**. The fstlib source code retains its original license.
 
 fstlib additionally bundles:
 
